@@ -2,15 +2,9 @@
 
 [![ci](https://github.com/ram15x/Retinopathy-Grading/actions/workflows/ci.yml/badge.svg)](https://github.com/ram15x/Retinopathy-Grading/actions/workflows/ci.yml)
 
-**Grade the retina. Test every idea.**
-
 Retinopathy Lab grades diabetic retinopathy from fundus photos into five levels, and studies whether conditional GANs can make useful synthetic retina images. It is a set of six repeatable experiments on the public RetinaMNIST dataset, every result produced by a run you can repeat, with 3 to 5 seeds each and mean and standard deviation reported.
 
 Built for research and learning. It is not a medical device.
-
-## How it helps
-
-Diabetic retinopathy is a leading cause of preventable vision loss, and grading it is a screening bottleneck. This project answers practical questions for anyone building a grader on a small, imbalanced dataset: which backbone to start from, whether ensembling helps, whether to treat the grades as ordered, whether contrast preprocessing is worth it, and whether synthetic images add anything beyond resampling.
 
 ## Experiments
 
